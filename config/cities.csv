@@ -1,0 +1,11 @@
+city_id,city_name,province,latitude,longitude,source_point_id,coord_source
+KIN,Kinshasa,Kinshasa,-4.3233,15.3081,POWER-KIN,Wikipedia Cities of the DRC 2026-08
+LUB,Lubumbashi,Haut-Katanga,-11.6697,27.4581,POWER-LUB,Wikipedia Cities of the DRC 2026-08
+KIS,Kisangani,Tshopo,0.5153,25.1911,POWER-KIS,Wikipedia Cities of the DRC 2026-08
+GOM,Goma,Nord-Kivu,-1.6794,29.2336,POWER-GOM,Wikipedia Cities of the DRC 2026-08
+MBU,Mbuji-Mayi,Kasaï-Oriental,-6.1209,23.5967,POWER-MBU,Wikipedia Cities of the DRC 2026-08
+MAT,Matadi,Kongo-Central,-5.8167,13.4833,POWER-MAT,Wikipedia Cities of the DRC 2026-08
+KAN,Kananga,Kasaï-Central,-5.8970,22.4488,POWER-KAN,Wikipedia Cities of the DRC 2026-08
+BUK,Bukavu,Sud-Kivu,-2.5000,28.8667,POWER-BUK,Wikipedia Cities of the DRC 2026-08
+KOL,Kolwezi,Lualaba,-10.7167,25.4667,POWER-KOL,Wikipedia Cities of the DRC 2026-08
+BUN,Bunia,Ituri,1.5604,30.2400,POWER-BUN,Wikipedia Cities of the DRC 2026-08

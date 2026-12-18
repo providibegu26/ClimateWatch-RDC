@@ -1,0 +1,7 @@
+version: 2
+sources:
+  - name: bronze
+    description: Observations quotidiennes NASA POWER stockées en Parquet dans le Data Lake
+    tables:
+      - name: climate
+        description: Table bronze chargée depuis les fichiers Parquet partitionnés

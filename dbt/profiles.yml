@@ -1,0 +1,15 @@
+climatewatch_rdc:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: ../data/warehouse/climatewatch.duckdb
+      schema: gold
+      threads: 4
+    gcp:
+      type: bigquery
+      method: oauth
+      project: "{{ env_var('GCP_PROJECT_ID') }}"
+      dataset: "{{ env_var('BQ_DATASET', 'climatewatch_rdc') }}"
+      threads: 4
+      location: "{{ env_var('GCP_REGION', 'europe-west1') }}"

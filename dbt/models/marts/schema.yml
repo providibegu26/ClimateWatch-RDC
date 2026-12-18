@@ -1,0 +1,32 @@
+version: 2
+models:
+  - name: dim_city
+    columns:
+      - name: city_key
+        tests: [not_null, unique]
+      - name: city_id
+        tests: [not_null, unique]
+  - name: dim_date
+    columns:
+      - name: date_key
+        tests: [not_null, unique]
+  - name: fact_climate
+    columns:
+      - name: date_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_key
+      - name: city_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_city')
+                field: city_key
+      - name: city_id
+        tests: [not_null]
+      - name: obs_date
+        tests: [not_null]

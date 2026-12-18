@@ -1,0 +1,67 @@
+# Paramètres NASA POWER Daily API vérifiés le 2026-12-18
+# Documentation : https://power.larc.nasa.gov/docs/services/api/temporal/daily/
+# Exemple réel : community=AG, fill_value=-999.0, time_standard=LST
+
+api:
+  base_url: https://power.larc.nasa.gov/api/temporal/daily/point
+  community: AG
+  format: JSON
+  time_standard: LST
+  timeout_seconds: 60
+  max_retries: 5
+  backoff_seconds: 2
+  fill_value: -999.0
+  start_date: "19810101"
+  # Laisser vide pour utiliser la date du jour ; les valeurs -999 (NRT incomplet) sont rejetées
+  end_date: ""
+
+parameters:
+  T2M:
+    field: temperature_avg
+    unit: C
+    longname: Temperature at 2 Meters
+    min: -20
+    max: 55
+  T2M_MAX:
+    field: temperature_max
+    unit: C
+    longname: Temperature at 2 Meters Maximum
+    min: -20
+    max: 60
+  T2M_MIN:
+    field: temperature_min
+    unit: C
+    longname: Temperature at 2 Meters Minimum
+    min: -25
+    max: 50
+  PRECTOTCORR:
+    field: precipitation
+    unit: mm/day
+    longname: Precipitation Corrected
+    min: 0
+    max: 500
+  RH2M:
+    field: humidity
+    unit: "%"
+    longname: Relative Humidity at 2 Meters
+    min: 0
+    max: 100
+  WS10M:
+    field: wind_speed
+    unit: m/s
+    longname: Wind Speed at 10 Meters
+    min: 0
+    max: 60
+
+# Seuils analytiques du projet — PAS des seuils officiels d'alerte
+analytics:
+  heavy_rain_mm: 20.0
+  hot_day_tmax_c: 32.0
+  baseline_start_year: 1991
+  baseline_end_year: 2020
+  anomaly_temp_c: 1.5
+
+lake:
+  bronze_prefix: bronze/nasa_power/parameter_set=default
+  silver_prefix: silver/climate_clean
+  gold_prefix: gold/climate_analytics

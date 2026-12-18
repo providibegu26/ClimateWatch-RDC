@@ -1,0 +1,5 @@
+project_id     = "your-gcp-project-id"
+region         = "europe-west1"
+bucket_name    = "climatewatch-rdc-lake-change-me"
+dataset_id     = "climatewatch_rdc"
+force_destroy  = false
